@@ -19,19 +19,19 @@
 const muhammadEtisam = {
   title: "Software Engineer / Backend Developer",
   stack: {
-    languages: ["Java", "C#", "C++", "Swift", "JavaScript", "Python"],
-    webFrameworks: ["Spring Boot", "ASP.NET", "HTML/CSS", "REST APIs"],
-    databases: ["SQL Server", "MySQL", "phpMyAdmin", "MongoDB"],
-    aiMl: ["Machine Learning", "Model Training", "Core ML", "AI-assisted Development"],
-    toolsTesting: ["Excel (Advanced)", "Postman", "Qodo Gen", "Git/GitHub"]
+    Languages: ["Java", "C#", "C++", "Swift", "JavaScript", "Python"],
+    WebFrameworks: ["Spring Boot", "ASP.NET", "HTML/CSS", "REST APIs"],
+    Databases: ["SQL Server", "MySQL", "phpMyAdmin", "MongoDB"],
+    AI/ML: ["Machine Learning", "Model Training", "Core ML", "AI-assisted Development"],
+    ToolsTesting: ["Excel (Advanced)", "Postman", "Qodo Gen", "Git/GitHub"]
   },
   launchedProjects: [
     "iOS Audiometry App (FYP) — Cochlear Technology Centre, Belgium",
     "Expense Manager App",
     "AC Services Booking System (CACS Portal)"
   ],
-  certifications: [],
-  status: "Open to work 🟢",
+  certifications: ["Business Analysis & Process Management", "Supervised Machine Learning: Regression and
+Classification"],
   openTo: ["Backend Development", "Software Engineering roles", "Full-time opportunities"]
 };
 ```
